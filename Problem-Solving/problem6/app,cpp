@@ -1,0 +1,85 @@
+iinclude <iostream>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+
+    while (t--) {
+        int n;
+        cin >> n;
+
+        string s;
+        cin >> s;
+
+        bool ok = true;
+
+     
+        for (int i = 1; i < n; i++) {
+            if (isalpha(s[i-1]) && isdigit(s[i])) {
+                ok = false;
+            }
+        }
+
+        
+        for (int i = 1; i < n; i++) {
+            if (isdigit(s[i]) && isdigit(s[i-1]) && s[i] < s[i-1]) {
+                ok = false;
+            }
+        }
+
+        
+        for (int i = 1; i < n; i++) {
+            if (isalpha(s[i]) && isalpha(s[i-1]) && s[i] < s[i-1]) {
+                ok = false;
+            }
+        }
+
+        if (ok) cout << "YES\n";
+        else cout << "NO\n";
+    }
+
+    return 0;
+}nclude <iostream>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+
+    while (t--) {
+        int n;
+        cin >> n;
+
+        string s;
+        cin >> s;
+
+        bool ok = true;
+
+        
+        for (int i = 1; i < n; i++) {
+            if (isalpha(s[i-1]) && isdigit(s[i])) {
+                ok = false;
+            }
+        }
+
+    
+        for (int i = 1; i < n; i++) {
+            if (isdigit(s[i]) && isdigit(s[i-1]) && s[i] < s[i-1]) {
+                ok = false;
+            }
+        }
+
+        
+        for (int i = 1; i < n; i++) {
+            if (isalpha(s[i]) && isalpha(s[i-1]) && s[i] < s[i-1]) {
+                ok = false;
+            }
+        }
+
+        if (ok) cout << "YES\n";
+        else cout << "NO\n";
+    }
+
+    return 0;
+}
